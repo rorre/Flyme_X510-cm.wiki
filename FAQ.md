@@ -26,6 +26,8 @@ No.
 
 Your device sucks, that's why.
 
+No jk I'll try to fix this when its in stable stage.
+
 **Battery drains so fast!**
 
 Lol it has so much services, what the fuck do you expect?
